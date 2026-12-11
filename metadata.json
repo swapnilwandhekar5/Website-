@@ -1,0 +1,8 @@
+{
+  "name": "NATHSEVA TRADERS — Healthy & Fresh Fruits",
+  "description": "NATHSEVA TRADERS supplies healthy and fresh farm-sourced fruits for retail and wholesale enquiries from Walki, Ahilyanagar, Maharashtra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
